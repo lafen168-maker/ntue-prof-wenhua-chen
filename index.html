@@ -1,0 +1,1998 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>陳玟樺副教授｜研究方向、著作分析與學術導覽</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f6f5f0;
+      --surface: #ffffff;
+      --surface-soft: #f0eee6;
+      --ink: #1b263b;
+      --ink-secondary: #4a5568;
+      --ink-muted: #718096;
+      --primary: #1f4e5f;       /* Nordic Fjord Teal */
+      --primary-light: #e6f0f2;
+      --primary-dark: #143642;
+      --accent: #c7643b;        /* Warm Terracotta */
+      --accent-light: #faece5;
+      --gold: #b0852b;
+      --gold-light: #fbf5e6;
+      --plum: #5a4673;
+      --plum-light: #f1edf7;
+      --border: #e2dfd5;
+      --shadow-sm: 0 2px 8px rgba(27, 38, 59, 0.05);
+      --shadow-md: 0 8px 24px rgba(27, 38, 59, 0.08);
+      --radius: 14px;
+      --radius-sm: 8px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: "Noto Serif TC", "Noto Sans TC", serif;
+    }
+
+    /* Top Sticky Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(246, 245, 240, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 700;
+      color: var(--primary-dark);
+      text-decoration: none;
+      font-size: 0.98rem;
+    }
+
+    .brand-badge {
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.72rem;
+      padding: 0.18rem 0.5rem;
+      border-radius: 999px;
+      letter-spacing: 0.04em;
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--ink-secondary);
+      font-size: 0.88rem;
+      font-weight: 500;
+      padding: 0.4rem 0.8rem;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* Layout Container */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #163a47 0%, #1f4e5f 55%, #2b6777 100%);
+      color: #fff;
+      border-radius: 20px;
+      padding: 2.5rem;
+      margin-bottom: 2rem;
+      position: relative;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: -80px;
+      top: -80px;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.11) 0%, rgba(255, 255, 255, 0) 70%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 1.75rem;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .avatar-wrap {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid rgba(255, 255, 255, 0.45);
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.14);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    }
+
+    .avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .avatar-fallback {
+      font-family: "Noto Serif TC", serif;
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: 0.05em;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255, 255, 255, 0.16);
+      padding: 0.28rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.03em;
+    }
+
+    .hero h1 {
+      font-size: 2.15rem;
+      line-height: 1.25;
+      margin-bottom: 0.4rem;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-en {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-weight: 400;
+      font-size: 1.15rem;
+      opacity: 0.85;
+      margin-left: 0.5rem;
+    }
+
+    .hero-sub {
+      font-size: 1rem;
+      opacity: 0.92;
+      margin-bottom: 1rem;
+    }
+
+    .hero-summary {
+      font-size: 0.95rem;
+      opacity: 0.92;
+      max-width: 780px;
+      background: rgba(0, 0, 0, 0.16);
+      padding: 0.9rem 1.15rem;
+      border-radius: var(--radius-sm);
+      border-left: 3px solid #f2b880;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      font-size: 0.85rem;
+      opacity: 0.92;
+    }
+
+    .hero-meta a {
+      color: #fde4cf;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* KPI Strip */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin-bottom: 2.25rem;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.25rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .kpi-num {
+      font-family: "Noto Serif TC", serif;
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    .kpi-label {
+      font-size: 0.85rem;
+      color: var(--ink-secondary);
+      margin-top: 0.25rem;
+      font-weight: 500;
+    }
+
+    .kpi-note {
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+      margin-top: 0.2rem;
+    }
+
+    /* Section Header */
+    section {
+      margin-bottom: 3rem;
+      scroll-margin-top: 76px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .section-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+
+    .section-head h2 {
+      font-size: 1.55rem;
+      color: var(--ink);
+    }
+
+    .section-desc {
+      font-size: 0.92rem;
+      color: var(--ink-secondary);
+      max-width: 680px;
+    }
+
+    /* Two-column Overview & Chart */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 0.85rem;
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* Trajectory Timeline */
+    .journey-list {
+      list-style: none;
+      position: relative;
+      padding-left: 1.4rem;
+    }
+
+    .journey-list::before {
+      content: "";
+      position: absolute;
+      left: 5px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: var(--border);
+    }
+
+    .journey-item {
+      position: relative;
+      padding-bottom: 1rem;
+    }
+
+    .journey-item:last-child {
+      padding-bottom: 0;
+    }
+
+    .journey-item::before {
+      content: "";
+      position: absolute;
+      left: -1.4rem;
+      top: 7px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 2px solid #fff;
+      box-shadow: 0 0 0 2px var(--primary-light);
+    }
+
+    .journey-item.highlight::before {
+      background: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-light);
+    }
+
+    .journey-year {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-light);
+      display: inline-block;
+      padding: 0.1rem 0.5rem;
+      border-radius: 4px;
+      margin-bottom: 0.2rem;
+    }
+
+    .journey-item.highlight .journey-year {
+      color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .journey-title {
+      font-weight: 600;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    .journey-text {
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+    }
+
+    /* Interactive SVG Bar Chart */
+    .chart-box {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .bar-row {
+      cursor: pointer;
+      padding: 0.55rem 0.65rem;
+      border-radius: var(--radius-sm);
+      transition: background 0.18s ease;
+    }
+
+    .bar-row:hover {
+      background: var(--surface-soft);
+    }
+
+    .bar-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+    }
+
+    .bar-track {
+      height: 12px;
+      background: var(--surface-soft);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.6s ease;
+    }
+
+    .bar-sub {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      margin-top: 0.25rem;
+    }
+
+    .awards-mini {
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px dashed var(--border);
+    }
+
+    .awards-mini h4 {
+      font-size: 0.86rem;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+
+    .award-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .award-pill {
+      font-size: 0.77rem;
+      background: var(--gold-light);
+      color: #7c5b16;
+      padding: 0.22rem 0.6rem;
+      border-radius: 6px;
+      border: 1px solid #eedca8;
+    }
+
+    /* Four Research Pillars Interactive Explorer */
+    .pillar-tabs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.85rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .pillar-tab {
+      text-align: left;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.1rem;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+
+    .pillar-tab:hover {
+      border-color: var(--primary);
+      transform: translateY(-2px);
+    }
+
+    .pillar-tab.active {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pillar-tab[data-color="accent"].active {
+      border-color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    .pillar-tab[data-color="plum"].active {
+      border-color: var(--plum);
+      background: var(--plum-light);
+    }
+
+    .pillar-tab[data-color="gold"].active {
+      border-color: var(--gold);
+      background: var(--gold-light);
+    }
+
+    .pillar-num {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .pillar-tab-title {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--ink);
+      margin-bottom: 0.2rem;
+    }
+
+    .pillar-tab-en {
+      font-size: 0.75rem;
+      color: var(--ink-secondary);
+    }
+
+    .pillar-detail {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 1.75rem;
+    }
+
+    .plain-box {
+      background: var(--surface-soft);
+      border-left: 4px solid var(--primary);
+      padding: 1rem 1.15rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      margin: 0.9rem 0 1.1rem;
+    }
+
+    .plain-label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 0.25rem;
+      letter-spacing: 0.04em;
+    }
+
+    .kw-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.75rem;
+    }
+
+    .kw {
+      font-size: 0.8rem;
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      color: var(--ink-secondary);
+    }
+
+    .insight-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+
+    .insight-list li {
+      font-size: 0.9rem;
+      color: var(--ink-secondary);
+      padding-left: 1.25rem;
+      position: relative;
+    }
+
+    .insight-list li::before {
+      content: "▸";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .pillar-side {
+      background: #faf9f5;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .pillar-side h4 {
+      font-size: 0.92rem;
+      color: var(--primary-dark);
+      margin-bottom: 0.6rem;
+    }
+
+    .rep-pub {
+      font-size: 0.84rem;
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .rep-pub:last-child {
+      border-bottom: none;
+    }
+
+    .rep-pub strong {
+      color: var(--ink);
+      display: block;
+    }
+
+    .btn-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 0.6rem 1rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.2s ease;
+      text-decoration: none;
+    }
+
+    .btn-link:hover {
+      background: var(--primary-dark);
+    }
+
+    /* Publications Explorer */
+    .filter-bar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.25rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .filter-row {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 240px;
+      padding: 0.6rem 0.95rem;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-family: inherit;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: #fff;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--ink-secondary);
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.16s ease;
+    }
+
+    .chip:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .chip.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .pub-count {
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      margin-bottom: 0.75rem;
+    }
+
+    .pub-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .pub-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.3rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .pub-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .pub-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .pub-badges {
+      display: flex;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.15rem 0.55rem;
+      border-radius: 4px;
+    }
+
+    .badge-year {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    .badge-type {
+      background: var(--primary-light);
+      color: var(--primary-dark);
+    }
+
+    .badge-tssci {
+      background: var(--gold-light);
+      color: #845e12;
+      border: 1px solid #ebd79f;
+    }
+
+    .badge-new {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .pub-title {
+      font-weight: 700;
+      font-size: 0.98rem;
+      line-height: 1.45;
+      color: var(--ink);
+    }
+
+    .pub-venue {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+    }
+
+    .pub-takeaway {
+      font-size: 0.86rem;
+      color: var(--ink-secondary);
+      background: var(--surface-soft);
+      padding: 0.65rem 0.85rem;
+      border-radius: var(--radius-sm);
+      margin-top: auto;
+    }
+
+    .pub-takeaway strong {
+      color: var(--primary-dark);
+    }
+
+    /* Recent News Timeline */
+    .news-filters {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.15rem;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .news-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.3rem;
+      box-shadow: var(--shadow-sm);
+      border-top: 4px solid var(--primary);
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .news-card.accent {
+      border-top-color: var(--accent);
+    }
+
+    .news-card.plum {
+      border-top-color: var(--plum);
+    }
+
+    .news-card.gold {
+      border-top-color: var(--gold);
+    }
+
+    .news-date {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    .news-card h3 {
+      font-size: 1.03rem;
+      line-height: 1.4;
+      color: var(--ink);
+    }
+
+    .news-card p {
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+    }
+
+    .news-meta {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      margin-top: auto;
+      padding-top: 0.4rem;
+    }
+
+    /* Dialogue Topics */
+    .dialogue-banner {
+      background: linear-gradient(120deg, #faece5 0%, #fbf5e6 100%);
+      border: 1px solid #eccbb8;
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .dialogue-banner strong {
+      color: #8f3f1f;
+      font-size: 1rem;
+    }
+
+    .dialogue-banner p {
+      font-size: 0.88rem;
+      color: #6b4634;
+    }
+
+    .checked-counter {
+      background: #fff;
+      border: 1px solid #e2b8a0;
+      color: #8f3f1f;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+    }
+
+    .starter-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .starter-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s ease;
+    }
+
+    .starter-card.picked {
+      border-color: var(--accent);
+      box-shadow: 0 4px 16px rgba(199, 100, 59, 0.14);
+    }
+
+    .starter-head {
+      padding: 1.1rem 1.35rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .starter-left {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .pick-btn {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+      border: 2px solid var(--border);
+      background: #fff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      font-size: 0.85rem;
+      color: #fff;
+      transition: all 0.16s ease;
+    }
+
+    .starter-card.picked .pick-btn {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .starter-topic-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: var(--primary-light);
+      padding: 0.12rem 0.5rem;
+      border-radius: 4px;
+      margin-bottom: 0.2rem;
+      display: inline-block;
+    }
+
+    .starter-title {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--ink);
+    }
+
+    .toggle-arrow {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      transition: transform 0.2s ease;
+    }
+
+    .starter-card.open .toggle-arrow {
+      transform: rotate(180deg);
+    }
+
+    .starter-body {
+      display: none;
+      padding: 0 1.35rem 1.25rem 3.7rem;
+      border-top: 1px dashed var(--border);
+      padding-top: 1rem;
+    }
+
+    .starter-card.open .starter-body {
+      display: block;
+    }
+
+    .starter-why {
+      font-size: 0.88rem;
+      color: var(--ink-secondary);
+      margin-bottom: 0.75rem;
+    }
+
+    .starter-quote {
+      background: var(--primary-light);
+      border-left: 3px solid var(--primary);
+      padding: 0.8rem 1rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-size: 0.9rem;
+      color: var(--primary-dark);
+      font-weight: 500;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      margin-top: 2rem;
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .kpi-grid,
+      .pillar-tabs {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .overview-grid,
+      .pillar-detail,
+      .pub-grid,
+      .news-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding: 1.65rem;
+      }
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: left;
+      }
+      .avatar-wrap {
+        width: 88px;
+        height: 88px;
+      }
+      .hero h1 {
+        font-size: 1.65rem;
+      }
+      .kpi-grid,
+      .pillar-tabs {
+        grid-template-columns: 1fr;
+      }
+      .starter-body {
+        padding-left: 1.35rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">
+        <span>陳玟樺副教授｜研究分析導覽</span>
+        <span class="brand-badge">學術研究總覽</span>
+      </a>
+      <nav class="nav-links" aria-label="主導覽">
+        <a href="#overview">30秒速覽</a>
+        <a href="#pillars">四大研究方向</a>
+        <a href="#publications">著作與計畫庫</a>
+        <a href="#news">近期新聞動態</a>
+        <a href="#dialogue">焦點交流議題</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <!-- Hero Profile -->
+    <section class="hero" aria-label="教授基本資料">
+      <div class="hero-grid">
+        <div class="avatar-wrap" id="avatarWrap">
+          <img
+            src="https://me.ntue.edu.tw/var/file/36/1036/pictures/990/m/mczh-tw150x150_large1377_775863417627.jpg"
+            alt="陳玟樺副教授"
+            onerror="this.style.display='none'; document.getElementById('avatarFallback').style.display='block';"
+          />
+          <span class="avatar-fallback" id="avatarFallback" style="display:none;">玟樺</span>
+        </div>
+        <div>
+          <div class="hero-eyebrow">
+            <span>國立臺北教育大學 數學暨資訊教育學系</span>
+            <span>•</span>
+            <span>2026 學術研究與著作總覽</span>
+          </div>
+          <h1>陳玟樺 <span class="hero-en">Wen-Hua Chen</span></h1>
+          <p class="hero-sub">副教授（Associate Professor）｜臺師大課程與教學所博士｜芬蘭赫爾辛基大學訪問學者</p>
+          <div class="hero-summary">
+            <strong>一句話認識她：</strong>從第一線高中數學老師出發，帶著科技部獎助深入<strong>芬蘭赫爾辛基中小學蹲點 365 天</strong>的課程研究者。她是臺灣學界將<strong>「芬蘭現象為本學習（Phenomenon-based Learning）」</strong>系統化引進並本土轉化的關鍵推手，近年更以<strong>課程社會學</strong>與<strong>數學本位</strong>視角，深度檢視臺灣 2030 雙語數學政策爭議與多元文化民族數學師培。
+          </div>
+          <div class="hero-meta">
+            <span>📧 <a href="mailto:chenwenhua@mail.ntue.edu.tw">chenwenhua@mail.ntue.edu.tw</a></span>
+            <span>☎️ (02) 2732-1104 #52463</span>
+            <span>🌐 <a href="https://me.ntue.edu.tw/p/405-1036-11824,c2105.php?Lang=zh-tw" target="_blank" rel="noopener">國北教大系所官方簡介</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KPI Strip -->
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-num">365 天</div>
+        <div class="kpi-label">芬蘭赫爾辛基中小學田野蹲點</div>
+        <div class="kpi-note">2018–2019 赫爾辛基大學訪問學者</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num">2 本專書</div>
+        <div class="kpi-label">遠流暢銷紀實 + 元照學術專著</div>
+        <div class="kpi-note">2020 現場觀察記、2024 立體學習專書</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num">18+ 篇</div>
+        <div class="kpi-label">學術期刊論文（逾 10 篇 TSSCI）</div>
+        <div class="kpi-note">含 2025《教育研究集刊》與《臺教社》新作</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num">4 大主軸</div>
+        <div class="kpi-label">芬蘭現象學習 × 雙語 × 多元文化 × 社會學</div>
+        <div class="kpi-note">兼具中學教學現場溫度與政策批判銳度</div>
+      </div>
+    </div>
+
+    <!-- Section 1: 30-Second Overview -->
+    <section id="overview">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">01 / EXECUTIVE BRIEFING</span>
+          <h2>30 秒速覽：她的學術演進與研究版圖</h2>
+        </div>
+        <p class="section-desc">快速掌握她從「數學教學實務」一路走到「芬蘭現象學習」與「雙語政策批判」的研究脈絡與核心關懷。</p>
+      </div>
+
+      <div class="overview-grid">
+        <!-- Left: Trajectory -->
+        <div class="card">
+          <h3>🧭 學術生涯四部曲（2013 – 2026）</h3>
+          <ul class="journey-list">
+            <li class="journey-item">
+              <span class="journey-year">2013 – 2017｜現場實踐與批判啟蒙</span>
+              <div class="journey-title">從中學數學老師到「師生共構」與批判數學素養</div>
+              <div class="journey-text">曾任新北市清水高中數學教師，推動數學閱讀理解（國教院活化教學列車代表），博士期間在國中教室進行三年「文化回應數學教學」田野，榮獲《教育研究集刊》2018 最佳論文獎。</div>
+            </li>
+            <li class="journey-item">
+              <span class="journey-year">2018 – 2021｜芬蘭 365 天田野與博士三冠王</span>
+              <div class="journey-title">深入赫爾辛基中小學，帶回「現象為本學習」第一手地景</div>
+              <div class="journey-text">獲科技部千里馬計畫赴芬蘭赫爾辛基大學訪問一年，博士論文連奪賈馥茗、田培林、臺灣教育社會學學會三項博論大獎，並於 2020 年出版遠流暢銷書《我在芬蘭中小學做研究的日子》。</div>
+            </li>
+            <li class="journey-item">
+              <span class="journey-year">2022 – 2024｜理論系統化與教科書社會學</span>
+              <div class="journey-title">出版現象學習學術鉅著，剖析數學教科書隱藏課程</div>
+              <div class="journey-text">任教國北教大數資系，以社會學視角分析芬蘭數學課本中的國家地景與國際教育，並於 2024 年 9 月出版元照專書《意義取向的立體學習──芬蘭現象為本學習：政策、理論、轉化及實踐》。</div>
+            </li>
+            <li class="journey-item highlight">
+              <span class="journey-year">2024 – 2026｜最新焦點：雙語數學爭議 × 民族數學師培</span>
+              <div class="journey-title">從課程社會學檢視雙語政策，並深耕多元文化師資培育</div>
+              <div class="journey-text">2025 年於《教育研究集刊》發表雙語數學政策批判重磅論文，同年 12 月於《臺灣教育社會學研究》探討數理師培生的「民族數學意識」；2026 暑期持續帶領國北教大師培生走入辛亥國小實踐雙語數學。</div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Right: Research Distribution & Awards -->
+        <div class="card">
+          <h3>📊 研究重心分布（點擊可跳至對應專區）</h3>
+          <div class="chart-box">
+            <div class="bar-row" onclick="selectPillar('phenbl', true)">
+              <div class="bar-head">
+                <span>1. 芬蘭教育與現象為本學習（PhenBL）</span>
+                <span style="color:var(--primary);">約 38%</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width:92%; background:var(--primary);"></div>
+              </div>
+              <div class="bar-sub">2 本專書、多篇 TSSCI/Scopus、AERA 國際發表、中譯未來學校專書</div>
+            </div>
+
+            <div class="bar-row" onclick="selectPillar('bilingual', true)">
+              <div class="bar-head">
+                <span>2. 雙語數學與 CLIL / EMI 課程改革</span>
+                <span style="color:var(--accent);">約 26%</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width:74%; background:var(--accent);"></div>
+              </div>
+              <div class="bar-sub">近年成長最快主軸！2025 教育研究集刊專論、國科會計畫、2026 雙語營隊</div>
+            </div>
+
+            <div class="bar-row" onclick="selectPillar('multicultural', true)">
+              <div class="bar-head">
+                <span>3. 多元文化數學與批判數學素養</span>
+                <span style="color:var(--plum);">約 20%</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width:60%; background:var(--plum);"></div>
+              </div>
+              <div class="bar-sub">2018 最佳論文獎、2025.12 民族數學意識最新論文、文化回應教學</div>
+            </div>
+
+            <div class="bar-row" onclick="selectPillar('sociology', true)">
+              <div class="bar-head">
+                <span>4. 數學教育社會學、教科書與課程史</span>
+                <span style="color:var(--gold);">約 16%</span>
+              </div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width:50%; background:var(--gold);"></div>
+              </div>
+              <div class="bar-sub">芬蘭數學課本隱藏課程、UN 兒童權利與課審會、臺灣數學課程發展史</div>
+            </div>
+          </div>
+
+          <div class="awards-mini">
+            <h4>🏆 重要學術與教學榮譽</h4>
+            <div class="award-pills">
+              <span class="award-pill">2022–2023 連續獲教師英語教學與教材著作獎</span>
+              <span class="award-pill">2021 臺灣教育社會學學會博論佳作</span>
+              <span class="award-pill">2019 賈馥茗教育基金會優良博論獎</span>
+              <span class="award-pill">2019 田培林教授優良博論獎</span>
+              <span class="award-pill">2018《教育研究集刊》最佳論文獎</span>
+              <span class="award-pill">TSSCI 多刊審查委員</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Four Research Pillars -->
+    <section id="pillars">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">02 / RESEARCH DIRECTIONS</span>
+          <h2>四大研究方向深度解析</h2>
+        </div>
+        <p class="section-desc">點擊下方任一主軸，即可切換查看該領域的白話解讀、核心觀點、關鍵字與代表作。</p>
+      </div>
+
+      <div class="pillar-tabs" role="tablist">
+        <button class="pillar-tab active" data-pillar="phenbl" data-color="primary" onclick="selectPillar('phenbl')">
+          <div class="pillar-num">PILLAR 01</div>
+          <div class="pillar-tab-title">芬蘭現象為本學習</div>
+          <div class="pillar-tab-en">Phenomenon-based Learning</div>
+        </button>
+        <button class="pillar-tab" data-pillar="bilingual" data-color="accent" onclick="selectPillar('bilingual')">
+          <div class="pillar-num">PILLAR 02</div>
+          <div class="pillar-tab-title">雙語數學與 CLIL</div>
+          <div class="pillar-tab-en">Bilingual Math & Policy</div>
+        </button>
+        <button class="pillar-tab" data-pillar="multicultural" data-color="plum" onclick="selectPillar('multicultural')">
+          <div class="pillar-num">PILLAR 03</div>
+          <div class="pillar-tab-title">多元文化與批判數學</div>
+          <div class="pillar-tab-en">Multicultural & Ethnomath</div>
+        </button>
+        <button class="pillar-tab" data-pillar="sociology" data-color="gold" onclick="selectPillar('sociology')">
+          <div class="pillar-num">PILLAR 04</div>
+          <div class="pillar-tab-title">數學教育社會學</div>
+          <div class="pillar-tab-en">Hidden Curriculum & History</div>
+        </button>
+      </div>
+
+      <div class="pillar-detail" id="pillarDetail">
+        <!-- Dynamically populated by JS -->
+      </div>
+    </section>
+
+    <!-- Section 3: Interactive Publications & Projects Explorer -->
+    <section id="publications">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">03 / PUBLICATIONS & PROJECTS</span>
+          <h2>代表著作與國科會計畫互動檢索庫</h2>
+        </div>
+        <p class="section-desc">整合自國北教大官方頁面與 2024–2026 最新發表紀錄。每筆皆附「白話重點摘要」，幫你快速掌握研究在做什麼。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="filter-row">
+          <input
+            type="text"
+            id="pubSearch"
+            class="search-input"
+            placeholder="搜尋關鍵字（例如：雙語、芬蘭、現象、教科書、民族數學、CLIL、2025...）"
+            oninput="renderPublications()"
+          />
+          <button class="chip active" data-type="all" onclick="setTypeFilter('all', this)">全部類型</button>
+          <button class="chip" data-type="book" onclick="setTypeFilter('book', this)">專書 / 譯作</button>
+          <button class="chip" data-type="journal" onclick="setTypeFilter('journal', this)">期刊論文</button>
+          <button class="chip" data-type="chapter" onclick="setTypeFilter('chapter', this)">專書章節</button>
+          <button class="chip" data-type="project" onclick="setTypeFilter('project', this)">國科會計畫</button>
+        </div>
+        <div class="filter-row">
+          <span style="font-size:0.82rem; color:var(--ink-muted); font-weight:600;">依研究主軸篩選：</span>
+          <button class="chip active" data-theme="all" onclick="setThemeFilter('all', this)">全部主軸</button>
+          <button class="chip" data-theme="phenbl" onclick="setThemeFilter('phenbl', this)">現象為本學習</button>
+          <button class="chip" data-theme="bilingual" onclick="setThemeFilter('bilingual', this)">雙語數學 / CLIL</button>
+          <button class="chip" data-theme="multicultural" onclick="setThemeFilter('multicultural', this)">多元文化 / 批判數學</button>
+          <button class="chip" data-theme="sociology" onclick="setThemeFilter('sociology', this)">教育社會學 / 教科書</button>
+        </div>
+      </div>
+
+      <div class="pub-count" id="pubCount"></div>
+      <div class="pub-grid" id="pubGrid"></div>
+    </section>
+
+    <!-- Section 4: Recent News & Media -->
+    <section id="news">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">04 / RECENT NEWS & MEDIA</span>
+          <h2>近期新聞、演講與媒體動態（2024 – 2026）</h2>
+        </div>
+        <p class="section-desc">掌握她近兩年的公開演講、最新發表、教學實踐與經典媒體專訪，讓對話跟上她的最新關注。</p>
+      </div>
+
+      <div class="news-filters">
+        <button class="chip active" onclick="filterNews('all', this)">全部動態</button>
+        <button class="chip" onclick="filterNews('2025-2026', this)">2025 – 2026 最新</button>
+        <button class="chip" onclick="filterNews('2024', this)">2024 重要里程碑</button>
+        <button class="chip" onclick="filterNews('media', this)">專訪 / Podcast / 影音</button>
+      </div>
+
+      <div class="news-grid" id="newsGrid"></div>
+    </section>
+
+    <!-- Section 5: Dialogue Topics -->
+    <section id="dialogue">
+      <div class="section-head">
+        <div>
+          <span class="section-tag">05 / DIALOGUE & PERSPECTIVES</span>
+          <h2>焦點對談與跨界交流議題</h2>
+        </div>
+        <p class="section-desc">精選 5 個最能呼應陳教授研究脈絡的核心提問與對話切角，可勾選收藏感興趣的議題，點擊展開背景解析與延伸提問。</p>
+      </div>
+
+      <div class="dialogue-banner">
+        <div>
+          <strong>💡 學術風格亮點：兼具「中學教學現場感」與「社會學批判深度」</strong>
+          <p>她並非只談抽象理論的學者，而是真正任教過高中數學、在芬蘭教室蹲點一整年、並持續帶領師培生走入國小實作的實踐型學者。從「政策理想 vs. 現場轉化」切入，最能看見其研究的獨特價值。</p>
+        </div>
+        <div class="checked-counter" id="checkedCounter">已收藏 0 / 5 個交流議題</div>
+      </div>
+
+      <div class="starter-list" id="starterList"></div>
+    </section>
+
+    <footer>
+      <div>
+        資料來源：國立臺北教育大學數學暨資訊教育學系官方教師頁面（me.ntue.edu.tw）、TSSCI 期刊公開目錄、國科會計畫紀錄與公開演講媒體資訊。
+      </div>
+      <div>
+        整理日期：2026-12-09 ｜ 學術研究與著作公開導覽
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // === Data: 4 Research Pillars ===
+    const PILLARS = {
+      phenbl: {
+        title: "芬蘭教育與「現象為本學習」（Phenomenon-based Learning）",
+        color: "var(--primary)",
+        plain: "傳統上課是把知識切碎成國文、英文、數學、自然；「現象為本學習」則是先丟出一個真實世界的現象（例如：氣候變遷、歐元、人權、永續生活），讓學生從不同學科的視角去拆解與探究，建立「立體而有意義的學習」。",
+        insights: [
+          "實地蹲點芬蘭赫爾辛基中小學 365 天，完整記錄芬蘭 2016 新課綱下「七大橫向能力（Transversal Competences）」與「多學科學習模組（MLM）」如何運作。",
+          "提出「意義取向的立體學習（Pop-ups Learning / 立體學習地景）」概念，強調跳脫平面知識堆疊，促成學生與世界的真實連結。",
+          "特別重視「芬蘭經驗如何轉化到臺灣 108 課綱」——不盲目照搬，而是從學習科學（Learning Science）與臺灣學校生態出發，設計本土化的現象取向跨領域課程。"
+        ],
+        keywords: ["現象為本學習 (PhenBL)", "芬蘭 2016 新課綱", "七大橫向能力", "立體學習地景", "學習科學", "IBMYP 探究教學", "跨領域課程統整"],
+        reps: [
+          { title: "《意義取向的立體學習──芬蘭現象為本學習：政策、理論、轉化及實踐》（2024）", note: "元照出版，集結多年研究與本土轉化架構的學術專書。" },
+          { title: "《我在芬蘭中小學做研究的日子》（2020）", note: "遠流出版，親身觀摩 365 天的教育現場暢銷紀實。" },
+          { title: "芬蘭中學現象為本學習與課程統整實證研究（2021, 2022）", note: "連續發表於《教育研究集刊》與《當代教育研究季刊》(TSSCI/Scopus)。" }
+        ]
+      },
+      bilingual: {
+        title: "雙語數學教育與 CLIL / EMI 課程改革",
+        color: "var(--accent)",
+        plain: "臺灣推動 2030 雙語政策後，許多學校試著「用英文教數學」。陳教授從課程社會學與數學教育本位切入，追問：這樣會不會反而稀釋了學生的數學思維深度？怎麼教才不會製造城鄉與語言新階級？",
+        insights: [
+          "2025 年最新《教育研究集刊》重磅論文訪談國內數學教育學者，直指雙語數學的結構性張力：數學概念深度 vs. 英語表達負擔、教材與師資斷裂，以及「新語言階級」風險。",
+          "主張「證據本位」與「數學本位資源整合策略」——語言應是輔助理解數學的工具，不應反客為主犧牲學科本質。",
+          "借鏡芬蘭自 1910 年代至 2016 課綱的多語教育演變，並將 CLIL（學科內容與語言整合學習）帶入國北教大師培課室與 2026 暑期辛亥國小雙語營隊實作。"
+        ],
+        keywords: ["2030 雙語政策批判", "雙語數學 (Bilingual Math)", "CLIL 學科語言整合", "數學本位策略", "新語言階級", "未來教師師培", "芬蘭多語政策"],
+        reps: [
+          { title: "〈小學數學教育學者對雙語教育課程政策形塑所涉入爭議及數學雙語教學之觀點〉（2025）", note: "《教育研究集刊》71(1) TSSCI，國科會計畫核心成果。" },
+          { title: "〈轉化芬蘭課室教學經驗的實作：學科內容和語言整合學習的數學教學〉（2023）", note: "收錄於《高等教育的 EMI 教學：理論與本土實務的對話》。" },
+          { title: "國科會計畫：從課程社會學觀點探討學科雙語教學課程改革歷程", note: "NSTC 112-2410-H-152-010 主持人。" }
+        ]
+      },
+      multicultural: {
+        title: "多元文化數學教育與批判數學素養",
+        color: "var(--plum)",
+        plain: "很多人以為「數學是客觀、沒有文化立場的」，但陳教授的研究證明：數學其實與生活文化、社會正義息息相關！她研究如何讓師生共構課程，用數學來「閱讀世界（Reading the World）」，並培養未來老師的民族數學意識。",
+        insights: [
+          "2025 年 12 月最新與劉美慧教授合著發表於《臺灣教育社會學研究》，探討數理師培生的「民族數學（Ethnomathematics）意識」，檢視多元文化數學在師培現場的光譜與落差。",
+          "博士早期即在臺灣國中課堂展開長達三年的「文化回應數學教學」與「師生共構課程」行動研究，深受 Paulo Freire 批判識讀啟發，該文榮獲《教育研究集刊》2018 最佳論文獎。",
+          "亦觀察芬蘭 IBMYP 課室如何將多元文化與人權議題自然融入日常教學，反思臺灣數理教育如何長出文化敏感度。"
+        ],
+        keywords: ["民族數學 (Ethnomathematics)", "文化回應數學教學", "批判數學素養", "Paulo Freire 批判識讀", "師生共構課程", "用數學閱讀世界", "社會正義"],
+        reps: [
+          { title: "〈誰在乎多元文化數學教育？數理師資培育生的民族數學意識探究〉（2025.12）", note: "《臺灣教育社會學研究》TSSCI 最新發表（與劉美慧合著）。" },
+          { title: "〈文化回應數學教學的師生共構：臺灣國中教室個案研究〉（2017）", note: "《教育研究集刊》TSSCI/Scopus，榮獲 2018 最佳論文獎。" },
+          { title: "芬蘭 IBMYP 英文教師融入多元文化議題之教學研究（2023）", note: "《教育評論》TSSCI（與劉美慧合著）。" }
+        ]
+      },
+      sociology: {
+        title: "數學教育社會學、教科書隱藏課程與課程史",
+        color: "var(--gold)",
+        plain: "用社會學的「X 光」去照數學教科書與教育政策——看課本裡的插圖、應用題背後藏了什麼國家認同與國際視野（隱藏課程），也回溯臺灣半世紀以來的數學課綱變革與學生參與課審會的權利。",
+        insights: [
+          "分析芬蘭小學數學教科書中的「隱藏課程」，發現看似單純的數學題目，其實巧妙鑲嵌了芬蘭國家地景、鄉村意象與國際教育（如五年級選修主題單元）。",
+          "從聯合國《兒童權利公約（UN CRC）》視角，深度檢視臺灣學生參與課程審議會（課審會）的權利與制度意涵。",
+          "深度參與國家教育研究院《臺灣中小學課程發展史系列叢書—數學科》撰寫，梳理 1961–2000 年臺灣數學課程改革與數學教師專業發展脈絡。"
+        ],
+        keywords: ["隱藏課程 (Hidden Curriculum)", "數學教科書分析", "國際教育", "聯合國兒童權利公約", "課審會學生代表", "臺灣數學課程史", "數學閱讀理解"],
+        reps: [
+          { title: "〈芬蘭國家地景鄉村意象的隱藏課程：以小學數學教科書為例〉（2023）", note: "《臺灣教育社會學研究》23(1) TSSCI（與劉美慧合著）。" },
+          { title: "芬蘭小學五年級數學教科書「選修主題」之國際教育內容分析（2022）", note: "《教科書研究》15(1) TSSCI。" },
+          { title: "臺灣學生參與課審會之重要議題：從聯合國兒童權利公約反思（2018）", note: "《當代教育研究季刊》26(4) TSSCI/Scopus。" }
+        ]
+      }
+    };
+
+    // === Data: Publications & Projects ===
+    const PUBLICATIONS = [
+      {
+        year: 2025,
+        type: "journal",
+        typeLabel: "期刊論文",
+        tssci: true,
+        isNew: true,
+        themes: ["multicultural", "sociology"],
+        title: "誰在乎多元文化數學教育？數理師資培育生的民族數學意識探究",
+        venue: "陳玟樺、劉美慧（2025年12月）。《臺灣教育社會學研究》",
+        takeaway: "最新發表！剖析臺灣數理師資培育生對「民族數學」與多元文化數學教育的理解光譜，點出師培現場如何從技術導向走向文化覺察。"
+      },
+      {
+        year: 2025,
+        type: "journal",
+        typeLabel: "期刊論文",
+        tssci: true,
+        isNew: true,
+        themes: ["bilingual", "sociology"],
+        title: "小學數學教育學者對雙語教育課程政策形塑所涉入爭議及數學雙語教學之觀點",
+        venue: "陳玟樺（2025年3月）。《教育研究集刊》，71(1)，41-84。",
+        takeaway: "2025 重磅專論！訪談數學教育學者，揭示臺灣雙語數學面臨「數學思維 vs. 英語負荷」與「新語言階級」困境，倡議證據本位與數學本位整合策略。"
+      },
+      {
+        year: 2024,
+        type: "book",
+        typeLabel: "學術專書",
+        tssci: false,
+        isNew: true,
+        themes: ["phenbl"],
+        title: "《意義取向的立體學習──芬蘭現象為本學習：政策、理論、轉化及實踐》",
+        venue: "陳玟樺（2024年9月）。臺北：元照出版公司（高等教育）。",
+        takeaway: "里程碑專著！系統整理芬蘭現象為本學習的政策、理論（對比 PBL/專題學習）與在地轉化實作框架，連結臺灣 108 課綱素養教育。"
+      },
+      {
+        year: 2023,
+        type: "project",
+        typeLabel: "國科會計畫",
+        tssci: false,
+        isNew: false,
+        themes: ["bilingual", "sociology"],
+        title: "從課程社會學觀點探討學科雙語教學課程改革歷程（主持人）",
+        venue: "國家科學及技術委員會專題研究計畫（NSTC 112-2410-H-152-010）",
+        takeaway: "探討臺灣推動學科雙語教學背後的權力結構、政策落差與現場調適，正是 2025《教育研究集刊》論文的核心實證基礎。"
+      },
+      {
+        year: 2023,
+        type: "journal",
+        typeLabel: "期刊論文",
+        tssci: true,
+        isNew: false,
+        themes: ["sociology", "phenbl"],
+        title: "Hidden curriculum for Finnish national landscape rural imagery: an example of the primary school mathematics textbook",
+        venue: "Chen, W.-H., & Liu, M.-H. (2023). Taiwan Journal of Sociology of Education, 23(1), 83-142.",
+        takeaway: "從社會學分析芬蘭小學數學課本中的「隱藏課程」，看見數學題目如何潛移默化傳遞芬蘭的自然地景與國家認同。"
+      },
+      {
+        year: 2023,
+        type: "journal",
+        typeLabel: "期刊論文",
+        tssci: true,
+        isNew: false,
+        themes: ["multicultural", "phenbl"],
+        title: "An English teacher integrates multicultural issues into teaching and learning for an International Baccalaureate Middle Year Program in Finland",
+        venue: "Chen, W.-H., & Liu, M.-H. (2023). Educational Review, 6(60), 1-49.",
+        takeaway: "觀察芬蘭 IBMYP 中學課堂，解析教師如何將多元文化議題深度融入語言與跨領域探究教學。"
+      },
+      {
+        year: 2023,
+        type: "chapter",
+        typeLabel: "專書章節",
+        tssci: false,
+        isNew: false,
+        themes: ["bilingual", "phenbl"],
+        title: "轉化芬蘭課室教學經驗的實作：學科內容和語言整合學習（CLIL）的數學教學",
+        venue: "陳玟樺（2023）。載於劉美慧、林子斌（主編），《高等教育的 EMI 教學：理論與本土實務的對話》，頁 27-78。",
+        takeaway: "將芬蘭課室觀察轉化為臺灣高等教育與師培現場可用的 CLIL 雙語數學教學實作設計。"
+      },
+      {
+        year: 2023,
+        type: "journal",
+        typeLabel: "期刊論文",
+        tssci: true,
+        isNew: false,
+        themes: ["bilingual"],
+        title: "Review of 'CLIL essentials for secondary school teachers' & 芬蘭多語環境與語言教學演變（1910s–2016）",
+        venue: "Contemporary Educational Research Quarterly (TSSCI/Scopus) & Journal of Education Research (2023).",
+        takeaway: "一面引介中學 CLIL 實務指南，一面從百年歷史脈絡爬梳芬蘭如何建構多語友善的課程生態，作為臺灣雙語政策借鏡。"
+      },
+      {
+        year: 2022,
+        type: "journal",
+        typeLabel: "期刊論文",
+        tssci: true,
+        isNew: false,
+        themes: ["phenbl"],
+        title: "The Phenomenon-based Learning in a Middle School in Finland",
+        venue: "Chen, W.-H., & Liu, M.-H. (2022). Contemporary Educational Research Quarterly, 30(1), 39-84. (TSSCI/Scopus)",
+        takeaway: "深入描繪芬蘭中學實施「現象為本學習週」的課程設計、師生協作模式與跨科教學現場實況。"
+      },
+      {
+        year: 2022,
+        type: "journal",
+        typeLabel: "期刊論文",
+        tssci: true,
+        isNew: false,
+        themes: ["sociology", "phenbl"],
+        title: "A Content Analysis of International Education in the Finnish Elementary School Mathematics Textbook",
+        venue: "Chen, W.-H. (2022). Journal of Textbook Research, 15(1), 1-41. (TSSCI)",
+        takeaway: "以芬蘭小學五年級數學課本「選修主題」單元為例，剖析國際教育與全球素養如何被編進數學教材。"
+      },
+      {
+        year: 2022,
+        type: "project",
+        typeLabel: "國科會計畫",
+        tssci: false,
+        isNew: false,
+        themes: ["phenbl", "bilingual"],
+        title: "現象為本學習學術專書編纂計畫 ＆ 以現象為本學習為基礎共構 CLIL 跨領域數學課程",
+        venue: "科技部／國科會專題研究計畫（主持人）",
+        takeaway: "將「現象為本學習」與「CLIL 雙語跨領域數學」兩大專長合體，推動專書出版與創新師培課程共構。"
+      },
+      {
+        year: 2021,
+        type: "journal",
+        typeLabel: "期刊論文",
+        tssci: true,
+        isNew: false,
+        themes: ["phenbl"],
+        title: "A Finnish School’s phenomenon-based learning curriculum integration design and students’ learning performance",
+        venue: "Chen, W.-H., & Liu, M.-H. (2021). Bulletin of Educational Research, 67(1), 107-157. (TSSCI/Scopus)",
+        takeaway: "分析芬蘭學校的現象為本課程統整設計，並實證追蹤學生的學習表現與高層次思考成長。"
+      },
+      {
+        year: 2020,
+        type: "book",
+        typeLabel: "暢銷專書",
+        tssci: false,
+        isNew: false,
+        themes: ["phenbl"],
+        title: "《我在芬蘭中小學做研究的日子：芬蘭中小學教育現場課室親身觀摩365日》",
+        venue: "陳玟樺（2020）。台北：遠流出版。（另發起中譯芬蘭未來學校專書 How to create the school of the future）",
+        takeaway: "臺灣教育界最具代表性的芬蘭課室現場紀實！生動呈現「沒有鐘聲、一生一課表、小學選修課」背後的教育哲學。"
+      },
+      {
+        year: 2020,
+        type: "journal",
+        typeLabel: "期刊論文",
+        tssci: true,
+        isNew: false,
+        themes: ["phenbl"],
+        title: "Practicing an Inquiry-Based History Teaching and Learning (IBMYP) & 芬蘭小學數學探究教學模式（縮圖與比例尺）",
+        venue: "Curriculum & Instruction Quarterly (TSSCI) & Journal of Curriculum Studies (2020).",
+        takeaway: "跨學科對照芬蘭歷史與小學數學課堂的探究教學設計，展示如何讓數學「縮圖與比例尺」變成真實生活探究。"
+      },
+      {
+        year: 2018,
+        type: "journal",
+        typeLabel: "期刊論文",
+        tssci: true,
+        isNew: false,
+        themes: ["sociology"],
+        title: "Important Issues on Taiwan Students' Participation in Curriculum Deliberation Council: Reflection from UN CRC",
+        venue: "Chen, W.-H., & Liu, M.-H. (2018). Contemporary Educational Research Quarterly, 26(4), 1-45. (TSSCI/Scopus)",
+        takeaway: "從聯合國兒童權利公約出發，探討臺灣學生代表參與課審會的表意權與民主課程治理意義。"
+      },
+      {
+        year: 2018,
+        type: "chapter",
+        typeLabel: "專書章節",
+        tssci: false,
+        isNew: false,
+        themes: ["sociology"],
+        title: "《臺灣中小學課程發展史系列叢書—數學科》：國中數學課程標準時期發展 ＆ 數學教師專業發展",
+        venue: "陳玟樺（2018）。國家教育研究院出版（兩大專章，合計逾 110 頁）。",
+        takeaway: "扎實梳理臺灣數學課綱演變與教師專業成長史，展現她對本土數學教育脈絡的深厚掌握。"
+      },
+      {
+        year: 2017,
+        type: "journal",
+        typeLabel: "期刊論文",
+        tssci: true,
+        isNew: false,
+        themes: ["multicultural"],
+        title: "Co-construction of Culturally Responsive Mathematics Teaching: The Case Study of a Junior High School Class in Taiwan",
+        venue: "Chen, W.-H. (2017). Bulletin of Educational Research, 63(2), 89-100. (TSSCI/Scopus｜2018 最佳論文獎)",
+        takeaway: "代表作之一！記錄在臺灣國中數學課堂如何與學生共構「文化回應數學教學」，打破數學冰冷抽離的刻板印象。"
+      },
+      {
+        year: 2014,
+        type: "chapter",
+        typeLabel: "專書章節",
+        tssci: false,
+        isNew: false,
+        themes: ["sociology"],
+        title: "數學閱讀理解的教學 ＆ 統計與機率教案實例（＋國教院活化教學列車示範影片）",
+        venue: "陳玟樺（2013, 2014）。國家教育研究院《跨領域閱讀策略教學研習手冊》與《閱讀策略融入國中數學》。",
+        takeaway: "展現她出身第一線數學教師的實務功力，早年即率先將「閱讀理解策略」融入數學課堂，獲國教院收錄為示範典範。"
+      }
+    ];
+
+    // === Data: Recent News & Media ===
+    const NEWS = [
+      {
+        group: "2025-2026",
+        color: "accent",
+        date: "2026 年暑期｜最新教學實踐",
+        title: "擔任國北教大「2026 暑期雙語營隊」數學領域指導教師",
+        desc: "參與國立臺北教育大學師資培育處雙語教學研究中心主辦、臺北市辛亥國小協辦之暑期雙語實作營隊，親自指導未來教師設計並實踐國小數學雙語教學，同步推動「教學專業英文」與本土師培接軌。",
+        meta: "主辦單位：國北教大師培處雙語教學研究中心 × 臺北市辛亥國小"
+      },
+      {
+        group: "2025-2026",
+        color: "plum",
+        date: "2025 年 12 月｜TSSCI 最新發表",
+        title: "於《臺灣教育社會學研究》發表「民族數學意識」重磅論文",
+        desc: "與劉美慧教授合著〈誰在乎多元文化數學教育？數理師資培育生的民族數學意識探究〉，關注臺灣數理師培生如何看待數學中的文化多樣性與社會脈絡。",
+        meta: "刊登期刊：《臺灣教育社會學研究》（TSSCI）"
+      },
+      {
+        group: "2025-2026",
+        color: "accent",
+        date: "2025 年 11 月 20 日｜專題演講",
+        title: "受邀北市大數學系演講：〈台灣數學雙語的挑戰與機會：數學教育學者觀點〉",
+        desc: "站在數學教育學者的實證立場，深度剖析臺灣雙語數學在政策推動與教學現場之間的落差、爭議與可行突破口。",
+        meta: "地點：臺北市立大學數學系（博愛校區）"
+      },
+      {
+        group: "2025-2026",
+        color: "primary",
+        date: "2025 年 3 月｜TSSCI 頂刊專論",
+        title: "《教育研究集刊》刊登雙語數學政策批判專論 ＆ Dewey 課程觀念評析",
+        desc: "於第 71 卷第 1 期發表〈小學數學教育學者對雙語教育課程政策形塑所涉入爭議及數學雙語教學之觀點〉（國科會 NSTC 112 計畫成果），同期亦發表〈評 Dewey 釋三類不當課程觀念〉。",
+        meta: "刊登期刊：《教育研究集刊》第 71 卷第 1 期（TSSCI）"
+      },
+      {
+        group: "2024",
+        color: "accent",
+        date: "2024 年 11 月 21 日｜專題演講",
+        title: "專題演講：〈台灣雙語政策下的數學雙語教學之爭議與思考〉",
+        desc: "針對臺灣 2030 雙語政策下數學科實施雙語教學的現場衝擊，與教育界和師培生展開對話與批判反思。",
+        meta: "公開學術演講紀錄"
+      },
+      {
+        group: "2024",
+        color: "primary",
+        date: "2024 年 9 月｜新書出版",
+        title: "出版學術專書《意義取向的立體學習──芬蘭現象為本學習》",
+        desc: "由元照出版（高等教育）發行，完整涵蓋「政策、理論、轉化及實踐」四大面向，是臺灣最系統化探討芬蘭現象為本學習與在地轉化的代表著作。",
+        meta: "出版社：元照出版公司（高等教育）"
+      },
+      {
+        group: "media",
+        color: "gold",
+        date: "廣播 ＆ Podcast 專訪",
+        title: "《飛碟早餐》唐湘龍專訪 ＆ Podcast《司南老師 Compass Teachers》#15",
+        desc: "在《飛碟早餐》分享芬蘭打破學科藩籬的課室見聞；在《司南老師》#15〈現象為本與立體式學習〉深度對談芬蘭經驗如何啟發臺灣新課綱與素養教學。",
+        meta: "媒體管道：飛碟聯播網、Apple Podcasts / YouTube"
+      },
+      {
+        group: "media",
+        color: "gold",
+        date: "教育部 CIRN 影音系列",
+        title: "主講《芬蘭中小學的數學教育》系列教學影音",
+        desc: "由教育部國民中小學課程與教學資源整合平臺（CIRN）與國北教大高教深耕計畫合作錄製，深入淺出解析芬蘭中小學數學課堂的思維、教材與教學實踐。",
+        meta: "資源平臺：教育部 CIRN / 國北教大高教深耕計畫"
+      }
+    ];
+
+    // === Data: Dialogue Topics ===
+    const STARTERS = [
+      {
+        id: "s1",
+        tag: "交流議題 01｜2024 新書與現象取向課程",
+        title: "從《意義取向的立體學習》出發：芬蘭「現象為本學習」在臺灣落地的最大關鍵",
+        why: "2024 年底出版的《意義取向的立體學習》集結了她多年研究心血，探討芬蘭現象為本學習如何在臺灣 108 課綱脈絡中進行在地轉化與實踐，是了解其課程觀點的核心切角。",
+        quote: "「在帶領臺灣教師與師培生推動『現象為本學習』的本土轉化過程中，最難跨越的關鍵門檻是課程設計本身，還是學校的評量機制與課表時間結構？」"
+      },
+      {
+        id: "s2",
+        tag: "交流議題 02｜2025 最新熱點：雙語數學的現實與解方",
+        title: "解讀 2025 年《教育研究集刊》新作：雙語數學如何不犧牲「數學思維深度」？",
+        why: "這是她近兩年最核心的研究與演講主題（包含 2025.03 期刊專論、2025.11 北市大演講、以及 2026 暑期辛亥國小雙語營隊）。她主張「數學本位」而非盲目全英語，極具政策與實務參考價值。",
+        quote: "「在雙語數學推動面臨『數學深度 vs. 英語負荷』的張力下，透過『數學本位資源整合策略』與暑期國小實作營隊，有哪些具體做法能讓學生既懂數學、又能自在運用雙語？」"
+      },
+      {
+        id: "s3",
+        tag: "交流議題 03｜跨界碰撞：當 AI 遇上「現象為本」與「批判數學素養」",
+        title: "在生成式 AI 都能解數學題的時代，數學教育更需要「意義取向」與「提問力」",
+        why: "身處「數學暨資訊教育學系」，又長期重視高層次思考、學習科學與批判數學素養（用數學閱讀世界），將 AI 時代的教學轉型與現象為本學習連結，能激盪出極具前瞻性的教育洞見。",
+        quote: "「當生成式 AI 解題既快又準，『現象為本學習』與『用數學閱讀世界』反而更顯關鍵——在 AI 時代，未來的數學教師最該保留與最該轉型的核心素養是什麼？」"
+      },
+      {
+        id: "s4",
+        tag: "交流議題 04｜田野觀察視角：芬蘭 365 天與課本隱藏課程",
+        title: "從「沒有鐘聲的芬蘭校園」與「數學課本裡的國家地景」看見教育文化差異",
+        why: "她在芬蘭赫爾辛基中小學蹲點 365 天，並從社會學視角分析「芬蘭小學數學課本裡的鄉村地景隱藏課程」，揭示了教科書與校園空間背後深層的文化脈絡。",
+        quote: "「在芬蘭中小學蹲點 365 天的田野經驗中，有哪些課室或校園裡的細微設計（如一生一課表、無鐘聲環境、課本裡的本土意象），最值得臺灣教育現場重新思考？」"
+      },
+      {
+        id: "s5",
+        tag: "交流議題 05｜2025.12 最新研究：多元文化與民族數學",
+        title: "探索 2025 年底最新發表的「民族數學意識」與數理師資培育",
+        why: "〈誰在乎多元文化數學教育？數理師資培育生的民族數學意識探究〉是她與劉美慧教授於 2025 年底剛刊出的最新研究，延續其博士時期的批判數學關懷，反思數理師培如何建立文化敏感度。",
+        quote: "「許多人常以為數學是完全中性、與文化無關的學科；在引導數理師培生認識『民族數學』與多元文化數學教育時，師培生通常會出現哪些觀念轉折與實踐挑戰？」"
+      }
+    ];
+
+    // === State ===
+    let activePillar = "phenbl";
+    let typeFilter = "all";
+    let themeFilter = "all";
+    let newsFilter = "all";
+    let pickedStarters = new Set();
+
+    try {
+      const saved = JSON.parse(localStorage.getItem("chen_wenhua_topic_picks") || "[]");
+      if (Array.isArray(saved)) pickedStarters = new Set(saved);
+    } catch (e) {}
+
+    // === Render Pillar Detail ===
+    function selectPillar(key, shouldScroll = false) {
+      activePillar = key;
+      document.querySelectorAll(".pillar-tab").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.pillar === key);
+      });
+
+      const p = PILLARS[key];
+      const detail = document.getElementById("pillarDetail");
+      detail.innerHTML = `
+        <div>
+          <h3 class="serif" style="font-size:1.25rem; color:${p.color}; margin-bottom:0.25rem;">${p.title}</h3>
+          <div class="plain-box" style="border-left-color:${p.color};">
+            <div class="plain-label" style="color:${p.color};">💡 30 秒白話解讀</div>
+            <div style="font-size:0.93rem; color:var(--ink);">${p.plain}</div>
+          </div>
+          <ul class="insight-list">
+            ${p.insights.map(item => `<li>${item}</li>`).join("")}
+          </ul>
+          <div class="kw-list">
+            ${p.keywords.map(k => `<span class="kw"># ${k}</span>`).join("")}
+          </div>
+        </div>
+        <div class="pillar-side">
+          <div>
+            <h4>📚 該主軸代表作</h4>
+            ${p.reps.map(r => `
+              <div class="rep-pub">
+                <strong>${r.title}</strong>
+                <span style="color:var(--ink-secondary);">${r.note}</span>
+              </div>
+            `).join("")}
+          </div>
+          <button class="btn-link" onclick="jumpToPubTheme('${key}')">
+            在下方著作庫篩選此主軸全部作品 ↓
+          </button>
+        </div>
+      `;
+
+      if (shouldScroll) {
+        document.getElementById("pillars").scrollIntoView({ behavior: "smooth" });
+      }
+    }
+
+    function jumpToPubTheme(theme) {
+      themeFilter = theme;
+      document.querySelectorAll("[data-theme]").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.theme === theme);
+      });
+      renderPublications();
+      document.getElementById("publications").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // === Render Publications ===
+    function setTypeFilter(type, btn) {
+      typeFilter = type;
+      document.querySelectorAll("[data-type]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderPublications();
+    }
+
+    function setThemeFilter(theme, btn) {
+      themeFilter = theme;
+      document.querySelectorAll("[data-theme]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderPublications();
+    }
+
+    function renderPublications() {
+      const q = (document.getElementById("pubSearch").value || "").trim().toLowerCase();
+      const filtered = PUBLICATIONS.filter(p => {
+        const matchType = typeFilter === "all" || p.type === typeFilter;
+        const matchTheme = themeFilter === "all" || p.themes.includes(themeFilter);
+        const matchText = !q ||
+          p.title.toLowerCase().includes(q) ||
+          p.venue.toLowerCase().includes(q) ||
+          p.takeaway.toLowerCase().includes(q) ||
+          String(p.year).includes(q);
+        return matchType && matchTheme && matchText;
+      });
+
+      document.getElementById("pubCount").textContent = `顯示 ${filtered.length} / ${PUBLICATIONS.length} 筆代表著作與計畫`;
+
+      const grid = document.getElementById("pubGrid");
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="card" style="grid-column:1/-1; text-align:center; color:var(--ink-muted);">查無符合條件的著作，試試清除搜尋字或切換篩選條件。</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => `
+        <article class="pub-card">
+          <div class="pub-top">
+            <div class="pub-badges">
+              <span class="badge badge-year">${p.year}</span>
+              <span class="badge badge-type">${p.typeLabel}</span>
+              ${p.tssci ? `<span class="badge badge-tssci">TSSCI</span>` : ""}
+              ${p.isNew ? `<span class="badge badge-new">近期焦點</span>` : ""}
+            </div>
+          </div>
+          <div class="pub-title">${p.title}</div>
+          <div class="pub-venue">${p.venue}</div>
+          <div class="pub-takeaway"><strong>白話重點：</strong>${p.takeaway}</div>
+        </article>
+      `).join("");
+    }
+
+    // === Render News ===
+    function filterNews(group, btn) {
+      newsFilter = group;
+      document.querySelectorAll(".news-filters .chip").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderNews();
+    }
+
+    function renderNews() {
+      const items = NEWS.filter(n => newsFilter === "all" || n.group === newsFilter);
+      const grid = document.getElementById("newsGrid");
+      grid.innerHTML = items.map(n => `
+        <article class="news-card ${n.color}">
+          <div class="news-date">${n.date}</div>
+          <h3>${n.title}</h3>
+          <p>${n.desc}</p>
+          <div class="news-meta">📌 ${n.meta}</div>
+        </article>
+      `).join("");
+    }
+
+    // === Render Dialogue Topics ===
+    function renderStarters() {
+      const list = document.getElementById("starterList");
+      list.innerHTML = STARTERS.map((s, idx) => {
+        const isPicked = pickedStarters.has(s.id);
+        return `
+          <div class="starter-card ${idx === 0 ? "open" : ""} ${isPicked ? "picked" : ""}" id="card-${s.id}">
+            <div class="starter-head" onclick="toggleStarter('${s.id}')">
+              <div class="starter-left">
+                <button
+                  class="pick-btn"
+                  title="收藏感興趣的交流議題"
+                  onclick="event.stopPropagation(); togglePick('${s.id}')"
+                  aria-label="收藏議題"
+                >${isPicked ? "✓" : ""}</button>
+                <div>
+                  <span class="starter-topic-tag">${s.tag}</span>
+                  <div class="starter-title">${s.title}</div>
+                </div>
+              </div>
+              <span class="toggle-arrow">▼</span>
+            </div>
+            <div class="starter-body">
+              <div class="starter-why"><strong>議題背景與核心脈絡：</strong>${s.why}</div>
+              <div class="starter-quote">💬 延伸提問：${s.quote}</div>
+            </div>
+          </div>
+        `;
+      }).join("");
+      updatePickedCounter();
+    }
+
+    function toggleStarter(id) {
+      const card = document.getElementById("card-" + id);
+      if (card) card.classList.toggle("open");
+    }
+
+    function togglePick(id) {
+      if (pickedStarters.has(id)) {
+        pickedStarters.delete(id);
+      } else {
+        pickedStarters.add(id);
+      }
+      try {
+        localStorage.setItem("chen_wenhua_topic_picks", JSON.stringify([...pickedStarters]));
+      } catch (e) {}
+
+      const card = document.getElementById("card-" + id);
+      if (card) {
+        const picked = pickedStarters.has(id);
+        card.classList.toggle("picked", picked);
+        const btn = card.querySelector(".pick-btn");
+        if (btn) btn.textContent = picked ? "✓" : "";
+      }
+      updatePickedCounter();
+    }
+
+    function updatePickedCounter() {
+      document.getElementById("checkedCounter").textContent =
+        `已收藏 ${pickedStarters.size} / ${STARTERS.length} 個交流議題`;
+    }
+
+    // === Active Nav Highlight on Scroll ===
+    const sections = ["overview", "pillars", "publications", "news", "dialogue"];
+    window.addEventListener("scroll", () => {
+      const pos = window.scrollY + 120;
+      let current = "overview";
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && el.offsetTop <= pos) current = id;
+      });
+      document.querySelectorAll(".nav-links a").forEach(a => {
+        a.classList.toggle("active", a.getAttribute("href") === "#" + current);
+      });
+    }, { passive: true });
+
+    // === Initialize ===
+    selectPillar("phenbl");
+    renderPublications();
+    renderNews();
+    renderStarters();
+  </script>
+</body>
+</html>
